@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <sub><em>Note: The cover banner above is a promotional graphic artwork, not an actual OS screenshot — see real desktop &amp; boot screenshots in <a href="#visual-preview">Visual Preview</a> below.</em></sub>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/status-active%20development%20(alpha)-E60019?style=for-the-badge" alt="Active Development" />
   <img src="https://img.shields.io/badge/Fedora-KDE%20Plasma%206%20(Wayland)-FFFFFF?style=for-the-badge&labelColor=111111" alt="Fedora KDE Plasma 6 Wayland" />
   <img src="https://img.shields.io/badge/install-user--space%20(no%20sudo)-FFD000?style=for-the-badge&labelColor=111111" alt="User-Space Install" />
@@ -23,6 +27,12 @@ SmileOS transforms your laptop into a live diagnostic machine interface — trac
 ---
 
 ## Visual Preview
+
+### Live Desktop (Fedora KDE Plasma 6 — Wayland)
+
+<p align="center">
+  <img src="./assets/previews/desktop.png" alt="SmileOS V1 Live Desktop Screenshot" width="100%" />
+</p>
 
 | Boot Splash (`KSplash` Typewriter) | Lock / Login Screen (`MACHINE ACCESS`) |
 | --- | --- |
@@ -200,7 +210,7 @@ SmileOS/
 ├── LICENSE                   # GNU GPL-3.0
 ├── assets/
 │   ├── fonts/                # Bundled VCR OSD Mono font + README
-│   ├── previews/             # GitHub hero banner & sanitized login preview
+│   ├── previews/             # GitHub hero banner, live desktop screenshot & login preview
 │   ├── svg/                  # Layered V1 diagram (base + 8 damage zone SVGs)
 │   └── wallpapers/           # Bundled 4K/HD V1 wallpapers + wallpapers.json
 ├── daemon/
