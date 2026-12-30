@@ -1,0 +1,61 @@
+{
+  "default": "v1_abyss",
+  "items": [
+    {
+      "id": "v1_abyss",
+      "title": "V1 // Abyss (Default)",
+      "file": "v1_abyss_3840x2160.jpg",
+      "resolution": "3840x2160",
+      "bg_hex": "#000000",
+      "default": true
+    },
+    {
+      "id": "v1_walk",
+      "title": "V1 // Walk",
+      "file": "v1_walk_1920x1200.png",
+      "resolution": "1920x1200",
+      "bg_hex": "#F30007",
+      "default": false
+    },
+    {
+      "id": "v1_smile",
+      "title": "V1 // Smile",
+      "file": "v1_smile_1920x1200.png",
+      "resolution": "1920x1200",
+      "bg_hex": "#EB1C22",
+      "default": false
+    },
+    {
+      "id": "v1_action",
+      "title": "V1 // Wings Action",
+      "file": "v1_action_1920x1200.png",
+      "resolution": "1920x1200",
+      "bg_hex": "#F10602",
+      "default": false
+    },
+    {
+      "id": "v1_descent",
+      "title": "V1 // Descent",
+      "file": "v1_descent_1920x1200.png",
+      "resolution": "1920x1200",
+      "bg_hex": "#CD0102",
+      "default": false
+    },
+    {
+      "id": "v1_slide",
+      "title": "V1 // Combat Slide",
+      "file": "v1_slide_1920x1200.png",
+      "resolution": "1920x1200",
+      "bg_hex": "#FF0401",
+      "default": false
+    },
+    {
+      "id": "v1_reflection",
+      "title": "V1 // Reflection",
+      "file": "v1_reflection_1920x1200.png",
+      "resolution": "1920x1200",
+      "bg_hex": "#F10602",
+      "default": false
+    }
+  ]
+}

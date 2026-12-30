@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "SmileOS"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "SmileOS V1 Top Status Bar (zero-fork live telemetry)",
+        "EnabledByDefault": true,
+        "Icon": "utilities-system-monitor",
+        "Id": "org.smileos.topbar",
+        "License": "MIT",
+        "Name": "SmileOS Top Bar",
+        "Version": "0.1.0-alpha"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

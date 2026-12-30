@@ -1,0 +1,16 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "SmileOS"
+            }
+        ],
+        "Description": "SmileOS V1 High-Contrast Black/White/Crimson Plasma Desktop Theme",
+        "Id": "SmileOS-Dark",
+        "License": "MIT",
+        "Name": "SmileOS Dark",
+        "Version": "0.1.0-alpha"
+    },
+    "X-Plasma-API": "5.0",
+    "fallback": "breeze-dark"
+}

@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "SmileOS"
+            }
+        ],
+        "Category": "Graphics",
+        "Description": "SmileOS V1 Machine Access technical blueprint lock and login screen wallpaper",
+        "Icon": "preferences-desktop-wallpaper",
+        "Id": "com.smileos.loginwallpaper",
+        "License": "GPL-2.0-or-later",
+        "Name": "SmileOS Machine Access",
+        "Version": "0.1.0-alpha"
+    },
+    "X-KDE-ParentApp": "org.kde.plasmashell"
+}

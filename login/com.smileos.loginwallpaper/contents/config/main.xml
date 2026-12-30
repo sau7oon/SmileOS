@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="General">
+    <entry name="ShowHud" type="Bool">
+      <label>Show SmileOS Machine Access HUD overlay</label>
+      <default>true</default>
+    </entry>
+    <entry name="ShowGrid" type="Bool">
+      <label>Show engineering background grid</label>
+      <default>true</default>
+    </entry>
+    <entry name="ShowCrimsonStripe" type="Bool">
+      <label>Show vertical crimson accent stripe behind V1 blueprint</label>
+      <default>true</default>
+    </entry>
+    <entry name="ShowScanline" type="Bool">
+      <label>Show subtle animated scanline across V1 blueprint</label>
+      <default>true</default>
+    </entry>
+    <entry name="DisableBlur" type="Bool">
+      <label>Keep login and lockscreen background sharp (disable KDE blur overlay)</label>
+      <default>true</default>
+    </entry>
+  </group>
+</kcfg>

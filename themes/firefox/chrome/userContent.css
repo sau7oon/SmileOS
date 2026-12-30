@@ -1,0 +1,60 @@
+/* SmileOS V1 — Firefox userContent.css (new tab bg: V1 Blood Moon 1920x1080 lossless PNG) */
+
+@-moz-document url("about:newtab"), url("about:home") {
+  body {
+    background-color: #000000 !important;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.14), rgba(0, 0, 0, 0.24)), url("smileos_bg.png") !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-attachment: fixed !important;
+    color: #FFFFFF !important;
+    font-family: "VCR OSD Mono", "Hack", "Liberation Mono", monospace !important;
+  }
+
+  .search-wrapper .search-handoff-button,
+  .search-wrapper input {
+    background-color: rgba(0, 0, 0, 0.92) !important;
+    border: 1px solid #FFFFFF !important;
+    border-radius: 0px !important;
+    color: #FFFFFF !important;
+    box-shadow: none !important;
+    font-family: "VCR OSD Mono", "Hack", "Liberation Mono", monospace !important;
+  }
+
+  .search-wrapper .search-handoff-button:hover,
+  .search-wrapper input:focus {
+    border-color: #E60019 !important;
+    box-shadow: none !important;
+  }
+
+  .top-site-outer .tile {
+    background-color: rgba(0, 0, 0, 0.90) !important;
+    border: 1px solid #2E2E2E !important;
+    border-radius: 0px !important;
+    box-shadow: none !important;
+  }
+
+  .top-site-outer:hover .tile {
+    border-color: #E60019 !important;
+  }
+
+  .top-site-outer .title,
+  .section-title span {
+    color: #FFFFFF !important;
+    font-family: "VCR OSD Mono", "Hack", "Liberation Mono", monospace !important;
+  }
+}
+
+@-moz-document url-prefix("about:preferences"), url-prefix("about:addons"), url-prefix("about:config") {
+  :root, body {
+    background-color: #000000 !important;
+    color: #FFFFFF !important;
+    --in-content-page-background: #000000 !important;
+    --in-content-box-background: #0A0A0A !important;
+    --in-content-border-color: #2E2E2E !important;
+    --in-content-primary-button-background: #E60019 !important;
+    --in-content-primary-button-background-hover: #FF001E !important;
+    --in-content-accent-color: #E60019 !important;
+    font-family: "VCR OSD Mono", "Hack", "Liberation Mono", monospace !important;
+  }
+}

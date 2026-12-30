@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <polygon points="4,10 26,10 31,17 60,17 60,54 4,54" fill="#FFFFFF"/>
+  <!-- Black film frame + play triangle -->
+  <rect x="19" y="25" width="26" height="20" fill="#000000"/>
+  <rect x="21" y="27" width="3" height="3" fill="#FFFFFF"/>
+  <rect x="21" y="33.5" width="3" height="3" fill="#FFFFFF"/>
+  <rect x="21" y="40" width="3" height="3" fill="#FFFFFF"/>
+  <rect x="40" y="27" width="3" height="3" fill="#FFFFFF"/>
+  <rect x="40" y="33.5" width="3" height="3" fill="#FFFFFF"/>
+  <rect x="40" y="40" width="3" height="3" fill="#FFFFFF"/>
+  <polygon points="28.5,29.5 37.5,35 28.5,40.5" fill="#FFFFFF"/>
+</svg>

@@ -1,0 +1,11 @@
+[Greeter]
+WallpaperPlugin=com.smileos.loginwallpaper
+
+[Greeter][LnF][org.kde.breeze.desktop][General]
+alwaysShowClock=false
+
+[Greeter][LnF][org.kde.breezedark.desktop][General]
+alwaysShowClock=false
+
+[Greeter][LnF][org.smileos.desktop][General]
+alwaysShowClock=false

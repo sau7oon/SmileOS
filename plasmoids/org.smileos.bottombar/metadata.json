@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "SmileOS"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "SmileOS V1 Bottom Console (Apps, Terminal, Files, DAMAGE REPORT, Network Safe Guard, Settings, Power, Layout OSD)",
+        "EnabledByDefault": true,
+        "Icon": "dialog-warning",
+        "Id": "org.smileos.bottombar",
+        "License": "MIT",
+        "Name": "SmileOS Bottom Bar",
+        "Version": "0.1.0-alpha"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

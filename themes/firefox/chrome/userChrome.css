@@ -1,0 +1,124 @@
+/* SmileOS V1 — Firefox userChrome.css (High-Contrast Black/White/Crimson) */
+
+:root {
+  --smile-bg: #000000;
+  --smile-surface: #0A0A0A;
+  --smile-elevated: #141414;
+  --smile-fg: #FFFFFF;
+  --smile-muted: #9A9A9A;
+  --smile-border: #2E2E2E;
+  --smile-red: #E60019;
+  --smile-red-bright: #FF001E;
+  --smile-font: "VCR OSD Mono", "Hack", "Liberation Mono", monospace;
+}
+
+#navigator-toolbox {
+  background-color: var(--smile-bg) !important;
+  border-bottom: 1px solid var(--smile-fg) !important;
+  font-family: var(--smile-font) !important;
+}
+
+#TabsToolbar,
+#titlebar {
+  background-color: var(--smile-bg) !important;
+  background-image: none !important;
+  color: var(--smile-fg) !important;
+}
+
+.tabbrowser-tab .tab-background {
+  background-color: var(--smile-bg) !important;
+  border: 1px solid var(--smile-border) !important;
+  border-bottom: none !important;
+  border-radius: 0px !important;
+  margin-block: 2px 0 !important;
+  box-shadow: none !important;
+}
+
+.tabbrowser-tab[selected="true"] .tab-background {
+  background-color: var(--smile-surface) !important;
+  border-color: var(--smile-fg) !important;
+  border-top: 2px solid var(--smile-red) !important;
+}
+
+.tabbrowser-tab:hover:not([selected="true"]) .tab-background {
+  background-color: var(--smile-elevated) !important;
+  border-color: var(--smile-muted) !important;
+}
+
+.tab-label {
+  color: var(--smile-muted) !important;
+  font-family: var(--smile-font) !important;
+}
+
+.tabbrowser-tab[selected="true"] .tab-label {
+  color: var(--smile-fg) !important;
+  font-weight: 700 !important;
+}
+
+#nav-bar {
+  background-color: var(--smile-bg) !important;
+  background-image: none !important;
+  color: var(--smile-fg) !important;
+  border-top: 1px solid var(--smile-border) !important;
+}
+
+#PersonalToolbar {
+  background-color: var(--smile-bg) !important;
+  color: var(--smile-muted) !important;
+  border-top: 1px solid var(--smile-border) !important;
+}
+
+#urlbar-background,
+#searchbar {
+  background-color: var(--smile-surface) !important;
+  border: 1px solid var(--smile-border) !important;
+  border-radius: 0px !important;
+  box-shadow: none !important;
+}
+
+#urlbar[focused="true"] > #urlbar-background,
+#searchbar:focus-within {
+  border-color: var(--smile-fg) !important;
+  box-shadow: none !important;
+}
+
+#urlbar-input,
+.urlbar-input {
+  color: var(--smile-fg) !important;
+  font-family: var(--smile-font) !important;
+}
+
+.urlbarView {
+  background-color: var(--smile-bg) !important;
+  color: var(--smile-fg) !important;
+  border: 1px solid var(--smile-fg) !important;
+  border-radius: 0px !important;
+}
+
+.urlbarView-row[selected] {
+  background-color: var(--smile-red) !important;
+  color: var(--smile-fg) !important;
+}
+
+menupopup,
+panel {
+  --panel-background: #000000 !important;
+  --panel-border-color: #FFFFFF !important;
+  --panel-color: #FFFFFF !important;
+  --panel-border-radius: 0px !important;
+}
+
+menuitem[_moz-menuactive="true"],
+menu[_moz-menuactive="true"] {
+  background-color: var(--smile-red) !important;
+  color: var(--smile-fg) !important;
+}
+
+toolbarbutton,
+toolbarbutton .toolbarbutton-icon {
+  border-radius: 0px !important;
+}
+
+toolbarbutton:hover {
+  background-color: var(--smile-elevated) !important;
+}

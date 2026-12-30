@@ -1,0 +1,19 @@
+[Unit]
+Description=SmileOS V1 Telemetry & Diagnostics Daemon
+After=plasma-workspace.target graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 %h/.local/share/smileos/daemon/smile_daemon.py
+WorkingDirectory=%h/.local/share/smileos/daemon
+Restart=on-failure
+RestartSec=3
+KillMode=process
+Nice=5
+Environment=PYTHONUNBUFFERED=1
+Environment=NO_PROXY=127.0.0.1,localhost
+Environment=no_proxy=127.0.0.1,localhost
+
+[Install]
+WantedBy=graphical-session.target

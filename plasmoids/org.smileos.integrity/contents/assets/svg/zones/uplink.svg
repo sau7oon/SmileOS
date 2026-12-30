@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 288" width="240" height="288">
+  <g fill="#FFFFFF" fill-opacity="0.40" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="miter">
+    <!-- Trimmed cleanly to start outside shoulder/arm silhouette so highlight never bleeds onto pauldron -->
+    <path d="M127 60 L224 37 L127 71 Z"/>
+    <path d="M127 72 L225 81 L126 84 Z"/>
+    <path d="M126 86 L203 129 L126 100 Z"/>
+    <path d="M126 106 L166 147 L124 114 Z"/>
+    <polyline points="165,146 184,171 232,171" fill="none" stroke-width="1.5"/>
+  </g>
+</svg>

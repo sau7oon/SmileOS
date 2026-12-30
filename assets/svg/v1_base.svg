@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 288" width="240" height="288">
+  <defs>
+    <filter id="eyeGlow" x="-140%" y="-140%" width="380%" height="380%">
+      <feGaussianBlur stdDeviation="2.6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Corner crosshairs & measurement rails -->
+  <g fill="none" stroke="#FFFFFF" stroke-linecap="square" stroke-width="1">
+    <path d="M5 13h7M8.5 9.5v7"/>
+    <path d="M218 13h7M221.5 9.5v7"/>
+    <path d="M5 266h7M8.5 262.5v7"/>
+    <path d="M218 266h7M221.5 262.5v7"/>
+    <!-- Left vertical height rail -->
+    <g opacity="0.88">
+      <line x1="22" y1="27" x2="22" y2="262"/>
+      <line x1="15" y1="27" x2="36" y2="27"/>
+      <line x1="16" y1="152" x2="28" y2="152"/>
+      <line x1="15" y1="262" x2="36" y2="262"/>
+    </g>
+    <!-- Bottom horizontal width rail (separated cleanly from vertical rail) -->
+    <g opacity="0.88">
+      <line x1="39" y1="272" x2="151" y2="272"/>
+      <line x1="39" y1="268" x2="39" y2="276"/>
+      <line x1="151" y1="268" x2="151" y2="276"/>
+    </g>
+  </g>
+
+  <!-- 1. WINGS (UPLINK) - 4 sleek tapered razor blades behind right shoulder -->
+  <g fill="#000000" stroke="#FFFFFF" stroke-width="1.25" stroke-linejoin="miter">
+    <!-- Wing 1: top swept blade -->
+    <path d="M119 60 L224 37 L124 72 Z"/>
+    <line x1="124" y1="66" x2="213" y2="41" stroke-width="0.65" opacity="0.82"/>
+    <!-- Wing 2: upper-mid horizontal blade -->
+    <path d="M121 71 L225 81 L118 85 Z"/>
+    <line x1="123" y1="78" x2="214" y2="81" stroke-width="0.65" opacity="0.82"/>
+    <!-- Wing 3: lower-mid blade -->
+    <path d="M118 82 L203 129 L111 94 Z"/>
+    <line x1="116" y1="88" x2="194" y2="124" stroke-width="0.65" opacity="0.82"/>
+    <!-- Wing 4: steep lower blade -->
+    <path d="M112 91 L166 147 L105 99 Z"/>
+    <line x1="110" y1="95" x2="159" y2="141" stroke-width="0.65" opacity="0.82"/>
+  </g>
+
+  <!-- 2. LEGS (KERNEL) -->
+  <g fill="#000000" stroke="#FFFFFF" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Left Thigh (sleek, slightly angular hip flare) -->
+    <path d="M62 118 C59 124 60 143 65 167 L66 176 L75 176 C77 159 78 141 77 127 L72 121 Z"/>
+    <path d="M64 126 C63 140 65 156 68 170" fill="none" stroke-width="0.7" opacity="0.82"/>
+    <path d="M72 127 C73 140 73 155 71 168" fill="none" stroke-width="0.65" opacity="0.7"/>
+    <!-- Right Thigh -->
+    <path d="M110 118 C113 124 112 143 107 167 L106 176 L97 176 C95 159 94 141 95 127 L100 121 Z"/>
+    <path d="M108 126 C109 140 107 156 104 170" fill="none" stroke-width="0.7" opacity="0.82"/>
+    <path d="M100 127 C99 140 99 155 101 168" fill="none" stroke-width="0.65" opacity="0.7"/>
+
+    <!-- Knee Joint Plates -->
+    <path d="M65 172 C68 168 73 168 76 172 L75 188 L70 194 L65 188 Z"/>
+    <path d="M96 172 C99 168 104 168 107 172 L107 188 L102 194 L97 188 Z"/>
+    <path d="M67 176 L74 176 L73 184 L70 188 L67 184 Z" fill="none" stroke-width="0.75"/>
+    <path d="M98 176 L105 176 L105 184 L102 188 L99 184 Z" fill="none" stroke-width="0.75"/>
+
+    <!-- Left Shin / Calf -->
+    <path d="M65 187 L62 200 C62 214 64 229 65 241 L73 241 C74 228 76 212 77 199 L76 187 L70 194 Z"/>
+    <path d="M68 196 L69 238" fill="none" stroke-width="0.7" opacity="0.8"/>
+    <path d="M73 196 C73 210 72 224 71 238" fill="none" stroke-width="0.58" opacity="0.6"/>
+    <!-- Right Shin / Calf -->
+    <path d="M107 187 L110 200 C110 214 108 229 107 241 L99 241 C98 228 96 212 95 199 L96 187 L102 194 Z"/>
+    <path d="M104 196 L103 238" fill="none" stroke-width="0.7" opacity="0.8"/>
+    <path d="M99 196 C99 210 100 224 101 238" fill="none" stroke-width="0.58" opacity="0.6"/>
+
+    <!-- Ankle Cuffs -->
+    <path d="M64 240 L74 240 L74 247 L64 247 Z"/>
+    <path d="M98 240 L108 240 L108 247 L98 247 Z"/>
+
+    <!-- Left & Right Feet (slightly rounded armor toes) -->
+    <path d="M64 247 L74 247 L76 255 C77 259 78 263 76 264 L59 264 C57 263 58 259 60 255 Z"/>
+    <path d="M60 258 L75.5 258" fill="none" stroke-width="0.75"/>
+    <path d="M64 250 L69 253.5 L74 250" fill="none" stroke-width="0.65" opacity="0.8"/>
+    <path d="M98 247 L108 247 L112 255 C114 259 115 263 113 264 L96 264 C94 263 95 259 96 255 Z"/>
+    <path d="M96.5 258 L112 258" fill="none" stroke-width="0.75"/>
+    <path d="M98 250 L103 253.5 L108 250" fill="none" stroke-width="0.65" opacity="0.8"/>
+  </g>
+
+  <!-- 3. PELVIS / HIP BLOCK (STORAGE) -->
+  <g fill="#000000" stroke="#FFFFFF" stroke-width="1.25" stroke-linejoin="round">
+    <path d="M72 114 L86 121 L100 114 L98 128 L89 141 L83 141 L74 128 Z"/>
+    <path d="M76 120 L86 127 L96 120" fill="none" stroke-width="0.75" opacity="0.85"/>
+    <line x1="86" y1="127" x2="86" y2="141" stroke-width="0.75" opacity="0.85"/>
+  </g>
+
+  <!-- 4. ARMS, ARTICULATED HANDS & PISTOL (SERVICES) -->
+  <g fill="#000000" stroke="#FFFFFF" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Left Pistol Barrel -->
+    <path d="M40 160 L45 161 L39 213 C38.5 215.5 34.5 215 35 212.5 Z"/>
+    <line x1="41.5" y1="168" x2="36.8" y2="210" stroke-width="0.55" opacity="0.7"/>
+
+    <!-- Left Upper Arm -->
+    <path d="M49 77 L62 79 L56 109 L46 107 Z"/>
+    <line x1="55" y1="81" x2="50.5" y2="105" stroke-width="0.65" opacity="0.75"/>
+    <!-- Left Elbow Joint -->
+    <ellipse cx="50.5" cy="111.5" rx="4.5" ry="3.8"/>
+    <line x1="47" y1="111.5" x2="54" y2="111.5" stroke-width="0.7"/>
+    <!-- Left Forearm -->
+    <path d="M45 114.5 L54.5 115.5 L49.5 144 L40.5 143 Z"/>
+    <line x1="49" y1="118" x2="44.5" y2="141" stroke-width="0.65" opacity="0.75"/>
+    <!-- Left Hand (slim palm + thumb + curled grip fingers) -->
+    <path d="M40 143 L49.5 144 L51 151 L50 158 L48 160 L46.5 153 L45 167 L43 167 L42.5 157 L40.5 166 L38.5 165 L39.5 155 L37 161 L35.5 159 L38.5 149 Z"/>
+    <path d="M40.5 148 L48.5 149" fill="none" stroke-width="0.7"/>
+
+    <!-- Right Upper Arm -->
+    <path d="M123 77 L110 79 L116 109 L126 107 Z"/>
+    <line x1="117" y1="81" x2="121.5" y2="105" stroke-width="0.65" opacity="0.75"/>
+    <!-- Right Elbow Joint -->
+    <ellipse cx="121.5" cy="111.5" rx="4.5" ry="3.8"/>
+    <line x1="118" y1="111.5" x2="125" y2="111.5" stroke-width="0.7"/>
+    <!-- Right Forearm -->
+    <path d="M127 114.5 L117.5 115.5 L122.5 144 L131.5 143 Z"/>
+    <line x1="123" y1="118" x2="127.5" y2="141" stroke-width="0.65" opacity="0.75"/>
+    <!-- Right Hand (articulated claw-like spread fingers) -->
+    <path d="M122.5 144 L132 143 L134 152 L133.5 164 L131.5 169 L129.5 169 L130.5 162 L129 156 L127.5 170 L125.5 170 L125 157 L123 165 L121.5 164 L122 153 L119.5 159 L118 157 L121 149 Z"/>
+    <path d="M123.5 149 L131.5 148" fill="none" stroke-width="0.7"/>
+  </g>
+
+  <!-- 5. TORSO / BROAD V-CHEST ARMOR (CORE) -->
+  <g fill="#000000" stroke="#FFFFFF" stroke-width="1.3" stroke-linejoin="round">
+    <!-- Narrow Segmented Waist / Abdomen -->
+    <path d="M72 88 L100 88 L96 115 L86 121 L76 115 Z"/>
+    <path d="M75 95 C81 98 91 98 97 95" fill="none" stroke-width="0.85"/>
+    <path d="M76 102 C82 105 90 105 96 102" fill="none" stroke-width="0.85"/>
+    <path d="M77 109 C82 112 90 112 95 109" fill="none" stroke-width="0.8"/>
+    <!-- Broad Upper Chest Plates -->
+    <path d="M62 58 L73 55 L99 55 L110 58 L108 79 L99 91 L73 91 L64 79 Z"/>
+    <!-- Iconic Wide Flat-Center V-Plate -->
+    <path d="M68 60 L78 60 L82 68 L90 68 L94 60 L104 60 L101 73 L91 79 L86 86 L81 79 L71 73 Z" stroke-width="1.05"/>
+    <line x1="78" y1="68" x2="94" y2="68" stroke-width="0.85"/>
+    <path d="M65 76 L78 82 L86 90 L94 82 L107 76" fill="none" stroke-width="0.9"/>
+  </g>
+
+  <!-- 6. NECK & BOXY BEVELED PAULDRONS (MEMORY) -->
+  <g fill="#000000" stroke="#FFFFFF" stroke-width="1.25" stroke-linejoin="round">
+    <path d="M75 54 L97 54 L99 61 L86 67 L73 61 Z"/>
+    <!-- Left Pauldron (wider, taller, beveled outer corner) -->
+    <path d="M66 56 L51 56 L45 62 L45 78 L63 79 L66 68 Z"/>
+    <path d="M51 59 L51 77" fill="none" stroke-width="0.7" opacity="0.75"/>
+    <path d="M64 59 L55 62 L55 77" fill="none" stroke-width="0.65" opacity="0.65"/>
+    <!-- Right Pauldron -->
+    <path d="M106 56 L121 56 L127 62 L127 78 L109 79 L106 68 Z"/>
+    <path d="M121 59 L121 77" fill="none" stroke-width="0.7" opacity="0.75"/>
+    <path d="M108 59 L117 62 L117 77" fill="none" stroke-width="0.65" opacity="0.65"/>
+  </g>
+
+  <!-- 7. HEAD / HELMET & GLOWING EYE (OPTICS) -->
+  <g fill="#000000" stroke="#FFFFFF" stroke-width="1.3" stroke-linejoin="round">
+    <path d="M79 23 C83 21.2 89 21.2 93 23 C97.5 30 99.5 39.5 98.5 49 L93.5 58 L78.5 58 L73.5 49 C72.5 39.5 74.5 30 79 23 Z"/>
+    <path d="M81.5 23 C80 31 79 37.5 79.5 44" fill="none" stroke-width="0.85"/>
+    <path d="M90.5 23 C92 31 93 37.5 92.5 44" fill="none" stroke-width="0.85"/>
+    <path d="M76.5 35 C75.5 42 76.5 49 79.5 55" fill="none" stroke-width="0.65" opacity="0.75"/>
+    <path d="M95.5 35 C96.5 42 95.5 49 92.5 55" fill="none" stroke-width="0.65" opacity="0.75"/>
+    <path d="M82 51.5 L86 55 L90 51.5" fill="none" stroke-width="0.75" opacity="0.8"/>
+    <ellipse cx="86" cy="43.5" rx="4.9" ry="4.1" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0.8" filter="url(#eyeGlow)"/>
+  </g>
+
+  <!-- 8. CALLOUT LINES & LABELS -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-linejoin="miter">
+    <polyline points="92,43.5 117,30 206,30"/>
+    <polyline points="90,108 220,108"/>
+    <polyline points="165,146 184,171 232,171"/>
+    <circle cx="92" cy="43.5" r="2.2" fill="#FFFFFF" stroke="none"/>
+    <circle cx="90" cy="108" r="2.4" fill="#FFFFFF" stroke="none"/>
+    <circle cx="165" cy="146" r="2.1" fill="#FFFFFF" stroke="none"/>
+  </g>
+  <g fill="#FFFFFF" font-family="VCR OSD Mono, Hack, Liberation Mono, monospace" font-size="11" font-weight="bold" letter-spacing="0.9">
+    <text x="160" y="25.5">OPTICS</text>
+    <text x="190" y="103">CORE</text>
+    <text x="187" y="166">UPLINK</text>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "SmileOS"
+            }
+        ],
+        "Category": "",
+        "Description": "SmileOS V1 ULTRAKILL-inspired monochrome & crimson workspace theme and boot splash",
+        "Id": "org.smileos.desktop",
+        "License": "GPL-2.0-or-later",
+        "Name": "SmileOS V1",
+        "Version": "0.1.0-alpha"
+    },
+    "Keywords": "Desktop;Workspace;Appearance;Look and Feel;SmileOS;V1;Splash;",
+    "X-Plasma-APIVersion": "2"
+}

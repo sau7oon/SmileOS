@@ -1,0 +1,54 @@
+@import 'colors.css';
+
+/* SmileOS V1 — Sharp Black/White/Crimson GTK3 styling */
+* {
+    border-radius: 0px;
+}
+
+window.csd decoration {
+    border: 1px solid #E60019;
+    box-shadow: none;
+}
+
+window.csd:backdrop decoration {
+    border: 1px solid #2E2E2E;
+    box-shadow: none;
+}
+
+headerbar,
+.titlebar {
+    background-color: #000000;
+    background-image: none;
+    color: #FFFFFF;
+    border-bottom: 1px solid #2E2E2E;
+    box-shadow: none;
+}
+
+headerbar:backdrop,
+.titlebar:backdrop {
+    background-color: #000000;
+    background-image: none;
+    color: #7A7A7A;
+    border-bottom: 1px solid #1A1A1A;
+}
+
+button,
+entry {
+    background-color: #0A0A0A;
+    background-image: none;
+    color: #FFFFFF;
+    border: 1px solid #2E2E2E;
+    box-shadow: none;
+}
+
+button:hover,
+entry:focus {
+    border-color: #FFFFFF;
+}
+
+row:selected,
+menuitem:hover,
+*:selected {
+    background-color: #E60019;
+    color: #FFFFFF;
+}

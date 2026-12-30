@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="48" viewBox="0 0 96 48">
+  <!-- Solid opaque #000000 flush panel FrameSvg (zero margin, zero rounding, zero blur) -->
+  <g id="layer1">
+    <rect id="topleft"     x="0"  y="0"  width="4"  height="4"  fill="#000000" fill-opacity="1" stroke="none"/>
+    <rect id="top"         x="4"  y="0"  width="32" height="4"  fill="#000000" fill-opacity="1" stroke="none"/>
+    <rect id="topright"    x="36" y="0"  width="4"  height="4"  fill="#000000" fill-opacity="1" stroke="none"/>
+    <rect id="left"        x="0"  y="4"  width="4"  height="32" fill="#000000" fill-opacity="1" stroke="none"/>
+    <rect id="center"      x="4"  y="4"  width="32" height="32" fill="#000000" fill-opacity="1" stroke="none"/>
+    <rect id="right"       x="36" y="4"  width="4"  height="32" fill="#000000" fill-opacity="1" stroke="none"/>
+    <rect id="bottomleft"  x="0"  y="36" width="4"  height="4"  fill="#000000" fill-opacity="1" stroke="none"/>
+    <rect id="bottom"      x="4"  y="36" width="32" height="4"  fill="#000000" fill-opacity="1" stroke="none"/>
+    <rect id="bottomright" x="36" y="36" width="4"  height="4"  fill="#000000" fill-opacity="1" stroke="none"/>
+
+    <!-- Matching opaque mask -->
+    <rect id="mask-topleft"     x="48" y="0"  width="4"  height="4"  fill="#000000" fill-opacity="1" stroke="none"/>
+    <rect id="mask-top"         x="52" y="0"  width="32" height="4"  fill="#000000" fill-opacity="1" stroke="none"/>
+    <rect id="mask-topright"    x="84" y="0"  width="4"  height="4"  fill="#000000" fill-opacity="1" stroke="none"/>
+    <rect id="mask-left"        x="48" y="4"  width="4"  height="32" fill="#000000" fill-opacity="1" stroke="none"/>
+    <rect id="mask-center"      x="52" y="4"  width="32" height="32" fill="#000000" fill-opacity="1" stroke="none"/>
+    <rect id="mask-right"       x="84" y="4"  width="4"  height="32" fill="#000000" fill-opacity="1" stroke="none"/>
+    <rect id="mask-bottomleft"  x="48" y="36" width="4"  height="4"  fill="#000000" fill-opacity="1" stroke="none"/>
+    <rect id="mask-bottom"      x="52" y="36" width="32" height="4"  fill="#000000" fill-opacity="1" stroke="none"/>
+    <rect id="mask-bottomright" x="84" y="36" width="4"  height="4"  fill="#000000" fill-opacity="1" stroke="none"/>
+
+    <!-- Zero padding/margin hints so panels sit flush against screen edges with zero gap -->
+    <rect id="hint-tile-center"         x="0"  y="42" width="1"    height="1"    fill="#000000"/>
+    <rect id="hint-top-margin"          x="4"  y="42" width="0.01" height="0.01" fill="#000000"/>
+    <rect id="hint-bottom-margin"       x="6"  y="42" width="0.01" height="0.01" fill="#000000"/>
+    <rect id="hint-left-margin"         x="8"  y="42" width="0.01" height="0.01" fill="#000000"/>
+    <rect id="hint-right-margin"        x="10" y="42" width="0.01" height="0.01" fill="#000000"/>
+    <rect id="thick-hint-top-margin"    x="12" y="42" width="0.01" height="0.01" fill="#000000"/>
+    <rect id="thick-hint-bottom-margin" x="14" y="42" width="0.01" height="0.01" fill="#000000"/>
+    <rect id="thick-hint-left-margin"   x="16" y="42" width="0.01" height="0.01" fill="#000000"/>
+    <rect id="thick-hint-right-margin"  x="18" y="42" width="0.01" height="0.01" fill="#000000"/>
+  </g>
+</svg>

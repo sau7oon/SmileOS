@@ -1,0 +1,16 @@
+[Unit]
+Description=SmileOS V1 Wayland Idle Watcher (ext_idle_notifier_v1)
+After=plasma-workspace.target graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 -m smileos.idle_watch 300000
+WorkingDirectory=%h/.local/share/smileos/daemon
+Environment=PYTHONPATH=%h/.local/share/smileos/daemon
+Restart=on-failure
+RestartSec=5
+Nice=10
+
+[Install]
+WantedBy=graphical-session.target

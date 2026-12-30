@@ -1,0 +1,16 @@
+{
+  "KPackageStructure": "KWin/Decoration",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "SmileOS"
+      }
+    ],
+    "Category": "",
+    "Description": "SmileOS V1 sharp monochrome window decoration with crimson active border",
+    "Id": "SmileOS-V1",
+    "License": "GPL-2.0-or-later",
+    "Name": "SmileOS-V1",
+    "Version": "0.1.0-alpha"
+  }
+}

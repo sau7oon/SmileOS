@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.tmp
+*.lock
+*.sock
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+runtime/

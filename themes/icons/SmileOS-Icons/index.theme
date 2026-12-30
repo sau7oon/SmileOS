@@ -1,0 +1,33 @@
+[Icon Theme]
+Name=SmileOS Icons
+Comment=SmileOS V1 sharp minimalist white folder and place icons (inherits breeze-dark)
+Inherits=breeze-dark
+Directories=places/64,places/32,mimetypes/64,mimetypes/32
+
+[places/64]
+Size=64
+Context=Places
+Type=Scalable
+MinSize=32
+MaxSize=256
+
+[places/32]
+Size=32
+Context=Places
+Type=Scalable
+MinSize=16
+MaxSize=64
+
+[mimetypes/64]
+Size=64
+Context=MimeTypes
+Type=Scalable
+MinSize=32
+MaxSize=256
+
+[mimetypes/32]
+Size=32
+Context=MimeTypes
+Type=Scalable
+MinSize=16
+MaxSize=64

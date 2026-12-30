@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "SmileOS"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "SmileOS V1 Right Telemetry Panel (SYSTEM / 60s, NETWORK, FUEL RANK, POWER PROFILE)",
+        "EnabledByDefault": true,
+        "Icon": "preferences-system-power-management",
+        "Id": "org.smileos.rightpanel",
+        "License": "MIT",
+        "Name": "SmileOS Right Panel",
+        "Version": "0.1.0-alpha"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

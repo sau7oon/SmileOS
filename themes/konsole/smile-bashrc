@@ -1,0 +1,11 @@
+# SmileOS V1 interactive bash configuration (optional)
+if [ -f "$HOME/.bashrc" ]; then
+    source "$HOME/.bashrc"
+fi
+
+# Minimalist ULTRAKILL-inspired prompt: user@v1:~$
+PS1='\[\e[38;2;255;255;255m\]\u\[\e[38;2;230;0;25m\]@v1\[\e[38;2;154;154;154m\]:\w\[\e[38;2;255;255;255m\]\$\[\e[0m\] '
+
+if [ -t 1 ]; then
+    printf '\e[38;2;230;0;25mSMILE OS\e[0m // \e[1;37mMACHINE INTERFACE // V1\e[0m\n'
+fi

@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "SmileOS"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "SmileOS V1 Left Desktop Panel (SYSTEM INTEGRITY, V1 schematic, UPTIME)",
+        "EnabledByDefault": true,
+        "Icon": "security-high",
+        "Id": "org.smileos.integrity",
+        "License": "MIT",
+        "Name": "SmileOS System Integrity",
+        "Version": "0.1.0-alpha"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
