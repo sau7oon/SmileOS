@@ -1,10 +1,32 @@
+<p align="center">
+  <img src="./assets/previews/banner.png" alt="SmileOS V1 — ULTRAKILL-inspired KDE Plasma 6 Desktop Environment" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/status-active%20development%20(alpha)-E60019?style=for-the-badge" alt="Active Development" />
+  <img src="https://img.shields.io/badge/Fedora-KDE%20Plasma%206%20(Wayland)-FFFFFF?style=for-the-badge&labelColor=111111" alt="Fedora KDE Plasma 6 Wayland" />
+  <img src="https://img.shields.io/badge/install-user--space%20(no%20sudo)-FFD000?style=for-the-badge&labelColor=111111" alt="User-Space Install" />
+  <img src="https://img.shields.io/badge/license-GPL--3.0-FFFFFF?style=for-the-badge&labelColor=111111" alt="GPL-3.0 License" />
+</p>
+
 # SmileOS v0.1.0 Alpha (Codename: V1)
 
 An **ULTRAKILL / V1-inspired** custom desktop environment, live hardware diagnostics HUD, and visual theme suite for **Fedora Linux / KDE Plasma 6 (Wayland)**.
 
 SmileOS transforms your laptop into a live diagnostic machine interface — tracking system health, power draw, thermal state, VPN link stability, and live journald events in real time using a lightweight pure-Python daemon and native KDE Plasma 6 QML widgets.
 
+> [!IMPORTANT]
+> **Work in Progress (`v0.1.0 Alpha`):** SmileOS is currently under **active development**. New features, HUD modules, diagnostic checks, visual refinements, and customization tools will continue to be added over time. Layouts, config keys, and visuals may evolve between alpha updates.
+
 > **Safe & Reversible:** SmileOS is a user-space customization layer — **not** a custom ISO. Core installation requires **no `sudo`**, never modifies VPN or network settings, and automatically creates a full pre-install backup so you can switch back or roll back at any time (including from a TTY).
+
+---
+
+## Visual Preview
+
+| Boot Splash (`KSplash` Typewriter) | Lock / Login Screen (`MACHINE ACCESS`) |
+| --- | --- |
+| <img src="./themes/look-and-feel/org.smileos.desktop/contents/previews/splash.png" alt="SmileOS KSplash Boot Sequence" width="100%" /> | <img src="./assets/previews/login_preview.png" alt="SmileOS MACHINE ACCESS Lock and Login Screen" width="100%" /> |
 
 ---
 
@@ -158,6 +180,17 @@ python3 daemon/smile_ctl.py status
 
 ---
 
+## Roadmap (In Progress)
+
+Planned additions as SmileOS continues evolving beyond `v0.1.0 Alpha`:
+
+- Interactive `POWER PROFILE: AUTO` rule editor UI inside Plasma widgets (thresholds, battery bands, thermal limits, and app rules).
+- Expanded `DAMAGE REPORT` self-healing actions and richer per-category troubleshooting hints.
+- Additional V1 HUD widgets, subtle status animations, and customization toggles.
+- Broader application theme coverage across common Linux desktop utilities.
+
+---
+
 ## Repository Structure
 
 ```text
@@ -167,6 +200,7 @@ SmileOS/
 ├── LICENSE                   # GNU GPL-3.0
 ├── assets/
 │   ├── fonts/                # Bundled VCR OSD Mono font + README
+│   ├── previews/             # GitHub hero banner & sanitized login preview
 │   ├── svg/                  # Layered V1 diagram (base + 8 damage zone SVGs)
 │   └── wallpapers/           # Bundled 4K/HD V1 wallpapers + wallpapers.json
 ├── daemon/
