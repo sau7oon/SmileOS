@@ -323,7 +323,10 @@ def set_ini_values(path: Path, updates: dict[str, dict[str, str]]) -> None:
 set_ini_values(cfg_dir / "kdeglobals", {
     "General": {"ColorScheme": "BreezeDark"},
     "Icons": {"Theme": "breeze-dark"},
-    "KDE": {"LookAndFeelPackage": "org.kde.breezedark.desktop"},
+    "KDE": {
+        "LookAndFeelPackage": "org.kde.breezedark.desktop",
+        "widgetStyle": "Breeze",
+    },
 })
 set_ini_values(cfg_dir / "plasmarc", {
     "Theme": {"name": "default"},

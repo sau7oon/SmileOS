@@ -19,8 +19,8 @@ IntensityAmount=0
 IntensityEffect=0
 
 [Colors:Button]
-BackgroundAlternate=20,20,20
-BackgroundNormal=16,16,16
+BackgroundAlternate=34,34,34
+BackgroundNormal=26,26,26
 DecorationFocus=230,0,25
 DecorationHover=255,0,30
 ForegroundActive=255,255,255
@@ -61,8 +61,8 @@ ForegroundPositive=255,255,255
 ForegroundVisited=154,154,154
 
 [Colors:Selection]
-BackgroundAlternate=180,0,20
-BackgroundNormal=230,0,25
+BackgroundAlternate=140,20,32
+BackgroundNormal=110,18,27
 DecorationFocus=255,255,255
 DecorationHover=255,0,30
 ForegroundActive=255,255,255
@@ -89,8 +89,8 @@ ForegroundPositive=255,255,255
 ForegroundVisited=154,154,154
 
 [Colors:View]
-BackgroundAlternate=10,10,10
-BackgroundNormal=0,0,0
+BackgroundAlternate=11,11,11
+BackgroundNormal=5,5,5
 DecorationFocus=230,0,25
 DecorationHover=255,0,30
 ForegroundActive=255,255,255
@@ -103,8 +103,8 @@ ForegroundPositive=255,255,255
 ForegroundVisited=154,154,154
 
 [Colors:Window]
-BackgroundAlternate=14,14,14
-BackgroundNormal=8,8,8
+BackgroundAlternate=22,22,22
+BackgroundNormal=18,18,18
 DecorationFocus=230,0,25
 DecorationHover=255,0,30
 ForegroundActive=255,255,255
@@ -125,9 +125,9 @@ shadeSortColumn=true
 contrast=4
 
 [WM]
-activeBackground=0,0,0
-activeBlend=230,0,25
+activeBackground=18,18,18
+activeBlend=20,20,20
 activeForeground=255,255,255
-inactiveBackground=0,0,0
-inactiveBlend=46,46,46
-inactiveForeground=122,122,122
+inactiveBackground=12,12,12
+inactiveBlend=16,16,16
+inactiveForeground=128,128,128

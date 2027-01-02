@@ -160,6 +160,11 @@ fi
 rm -f "$TARGET_HOME"/.cache/icon-cache.kcache "$TARGET_HOME"/.cache/plasma_theme_SmileOS*.kcache
 rm -rf "$TARGET_HOME/.local/share/kwin/effects/login"
 rm -rf "$TARGET_HOME/.local/share/fonts/SmileOS"
+rm -rf "$CFG_DIR/Kvantum/SmileOS-Retro"
+if [ -f "$CFG_DIR/Kvantum/kvantum.kvconfig" ] && grep -q "SmileOS-Retro" "$CFG_DIR/Kvantum/kvantum.kvconfig" 2>/dev/null; then
+  rm -f "$CFG_DIR/Kvantum/kvantum.kvconfig"
+fi
+rmdir "$CFG_DIR/Kvantum" 2>/dev/null || true
 if [ "$DRY_RUN" -eq 0 ] && command -v fc-cache >/dev/null 2>&1; then
   fc-cache -f "$TARGET_HOME/.local/share/fonts" >/dev/null 2>&1 || true
 fi

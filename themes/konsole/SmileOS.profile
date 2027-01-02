@@ -10,6 +10,8 @@ CustomCursorTextColor=255,255,255
 UseCustomCursorColor=true
 
 [General]
+Command=/bin/bash -c 'exec /bin/bash --rcfile "$HOME/.local/share/konsole/smile-bashrc"'
+LocalTabTitleFormat=Have fun. // %n
 Name=SmileOS
 Parent=FALLBACK/
 

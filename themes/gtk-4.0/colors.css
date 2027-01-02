@@ -1,17 +1,17 @@
 /* SmileOS V1 GTK4 color overrides */
-@define-color window_bg_color #000000;
+@define-color window_bg_color #121212;
 @define-color window_fg_color #FFFFFF;
-@define-color view_bg_color #000000;
+@define-color view_bg_color #050505;
 @define-color view_fg_color #FFFFFF;
-@define-color headerbar_bg_color #000000;
+@define-color headerbar_bg_color #121212;
 @define-color headerbar_fg_color #FFFFFF;
-@define-color headerbar_border_color #2E2E2E;
-@define-color card_bg_color #0A0A0A;
+@define-color headerbar_border_color #222222;
+@define-color card_bg_color #1A1A1A;
 @define-color card_fg_color #FFFFFF;
-@define-color popover_bg_color #0A0A0A;
+@define-color popover_bg_color #121212;
 @define-color popover_fg_color #FFFFFF;
-@define-color accent_bg_color #E60019;
+@define-color accent_bg_color #6E121B;
 @define-color accent_fg_color #FFFFFF;
-@define-color accent_color #FF001E;
+@define-color accent_color #E60019;
 @define-color warning_color #FFD600;
 @define-color error_color #FF001E;

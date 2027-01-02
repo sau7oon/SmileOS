@@ -71,6 +71,15 @@ if [ -d "$TARGET_HOME/.local/share/fonts/SmileOS" ]; then
   echo "  -> Moved fonts/SmileOS to $BKP_DIR"
 fi
 
+if [ -d "$CFG_DIR/Kvantum/SmileOS-Retro" ]; then
+  mv "$CFG_DIR/Kvantum/SmileOS-Retro" "$BKP_DIR/Kvantum_SmileOS-Retro"
+  echo "  -> Moved Kvantum/SmileOS-Retro to $BKP_DIR"
+fi
+if [ -f "$CFG_DIR/Kvantum/kvantum.kvconfig" ] && grep -q "SmileOS-Retro" "$CFG_DIR/Kvantum/kvantum.kvconfig" 2>/dev/null; then
+  mv "$CFG_DIR/Kvantum/kvantum.kvconfig" "$BKP_DIR/kvantum.kvconfig"
+fi
+rmdir "$CFG_DIR/Kvantum" 2>/dev/null || true
+
 if [ -d "$TARGET_HOME/.local/share/plasma/shells/org.kde.plasma.desktop" ]; then
   mv "$TARGET_HOME/.local/share/plasma/shells/org.kde.plasma.desktop" "$BKP_DIR/shells_org.kde.plasma.desktop"
   echo "  -> Moved shadowing shells/org.kde.plasma.desktop to $BKP_DIR"

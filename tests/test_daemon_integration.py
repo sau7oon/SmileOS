@@ -317,6 +317,39 @@ class TestDaemonIntegration(unittest.TestCase):
                 for field in ("ts", "tag", "sev", "color", "msg_color", "msg"):
                     self.assertIn(field, row)
 
+    def test_smile_fetch_outputs_v1_banner_and_telemetry(self) -> None:
+        fetch_bin = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "daemon", "smile_fetch.py"))
+        with tempfile.TemporaryDirectory() as tmp:
+            telem_path = os.path.join(tmp, "telemetry.json")
+            with open(telem_path, "w", encoding="utf-8") as fh:
+                json.dump({
+                    "integrity": {"rank": "P", "label": "PERFECT"},
+                    "fuel": {"present": True, "percent": 71, "rank": "Supreme"},
+                }, fh)
+            env = dict(os.environ)
+            env["SMILEOS_RUNTIME_DIR"] = tmp
+            res = subprocess.run(
+                [sys.executable, fetch_bin, "--tip-index", "0", "--no-color"],
+                env=env,
+                capture_output=True,
+                text=True,
+                check=True,
+            )
+            out = res.stdout
+            for needle in (
+                "SmileOS 0.1.0 Alpha (V1)",
+                "Tip of the day:",
+                "MANKIND IS DEAD.",
+                "BLOOD IS FUEL.",
+                "HELL IS FULL.",
+                "P | PERFECT",
+                "71% Supreme",
+                "SmileOS-Icons [Crimson]",
+                "VCR OSD Mono",
+            ):
+                self.assertIn(needle, out)
+
+
 
 if __name__ == "__main__":
     unittest.main()

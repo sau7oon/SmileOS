@@ -157,7 +157,7 @@ rm -rf "$DATA_DIR/daemon"
 cp -a "$REPO_DIR/daemon" "$DATA_DIR/daemon"
 find "$DATA_DIR/daemon" -name "__pycache__" -type d -exec rm -rf {} +
 find "$DATA_DIR/daemon" -name "*.pyc" -type f -delete
-chmod +x "$DATA_DIR/daemon/smile_daemon.py" "$DATA_DIR/daemon/smile_ctl.py" "$DATA_DIR/daemon/smile_term.py" "$DATA_DIR/daemon/smile_askpass.py"
+chmod +x "$DATA_DIR/daemon/smile_daemon.py" "$DATA_DIR/daemon/smile_ctl.py" "$DATA_DIR/daemon/smile_term.py" "$DATA_DIR/daemon/smile_askpass.py" "$DATA_DIR/daemon/smile_fetch.py"
 
 rm -rf "$DATA_DIR/scripts"
 cp -a "$REPO_DIR/scripts" "$DATA_DIR/scripts"
@@ -244,6 +244,14 @@ rm -rf "$TARGET_HOME/.local/share/kwin/effects/login"
 cp -a "$REPO_DIR/themes/kwin-effects/login" "$TARGET_HOME/.local/share/kwin/effects/login"
 
 cp -a "$REPO_DIR/themes/konsole/." "$TARGET_HOME/.local/share/konsole/"
+
+# Install Kvantum SmileOS-Retro theme (user-space, zero sudo)
+if [ -d "$REPO_DIR/themes/kvantum/SmileOS-Retro" ]; then
+  mkdir -p "$CFG_DIR/Kvantum"
+  rm -rf "$CFG_DIR/Kvantum/SmileOS-Retro"
+  cp -a "$REPO_DIR/themes/kvantum/SmileOS-Retro" "$CFG_DIR/Kvantum/SmileOS-Retro"
+  printf '[General]\ntheme=SmileOS-Retro\n' > "$CFG_DIR/Kvantum/kvantum.kvconfig"
+fi
 
 if [ -d "$REPO_DIR/assets/fonts" ]; then
   mkdir -p "$TARGET_HOME/.local/share/fonts/SmileOS"
@@ -343,10 +351,14 @@ def set_ini_values(path: Path, updates: dict[str, dict[str, str]], remove_keys: 
 
 # Merge all palette sections ([ColorEffects:*], [Colors:*], [WM]) from SmileOS.colors
 # so leftover TomcatOS purple palette entries in kdeglobals are completely replaced.
+widget_style = "kvantum" if Path("/usr/lib64/qt6/plugins/styles/libkvantum.so").is_file() else "Breeze"
 kde_updates: dict[str, dict[str, str]] = {
     "General": {"ColorScheme": "SmileOS"},
     "Icons": {"Theme": "SmileOS-Icons"},
-    "KDE": {"LookAndFeelPackage": "org.kde.breezedark.desktop"},
+    "KDE": {
+        "LookAndFeelPackage": "org.kde.breezedark.desktop",
+        "widgetStyle": widget_style,
+    },
 }
 for sec, kv in parse_ini(colors_src).items():
     if sec.startswith("ColorEffects:") or sec.startswith("Colors:") or sec == "WM":
@@ -365,6 +377,10 @@ set_ini_values(cfg_dir / "kwinrc", {
 })
 set_ini_values(cfg_dir / "konsolerc", {
     "Desktop Entry": {"DefaultProfile": "SmileOS.profile"},
+    "KonsoleWindow": {"ShowMenuBarByDefault": "true"},
+    "MainWindow": {"MenuBar": "Enabled", "ToolBar": "Disabled"},
+    "MainWindow][Toolbar mainToolBar": {"Hidden": "true"},
+    "MainWindow][Toolbar sessionToolbar": {"Hidden": "true"},
 })
 
 # Strip leftover [tomcat-hud-terminal] KWin rule so Konsole opens normally under SmileOS
@@ -449,6 +465,7 @@ if [ "$DRY_RUN" -eq 0 ] && [ "$SKIP_RELOAD" -eq 0 ]; then
     plasma-apply-colorscheme SmileOS 2>/dev/null || true
   fi
   rm -f "$TARGET_HOME"/.cache/icon-cache.kcache "$TARGET_HOME"/.cache/plasma_theme_*.kcache
+  rm -rf "$TARGET_HOME"/.cache/kwin/qmlcache/*
   qdbus-qt6 org.kde.KWin /KWin reconfigure 2>/dev/null || true
   systemctl --user reset-failed plasma-plasmashell.service 2>/dev/null || true
   systemctl --user start plasma-plasmashell.service

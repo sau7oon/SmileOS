@@ -74,9 +74,9 @@ SmileOS transforms your laptop into a live diagnostic machine interface — trac
 
 ### Visual Theme Suite
 - **Color Scheme & Plasma Theme:** `SmileOS.colors` and `SmileOS-Dark` (monochrome `#000000` / `#FFFFFF` with `#E60019` crimson and `#FFD000` yellow accents).
-- **KWin Window Decoration & Effects:** `SmileOS-V1` Aurorae theme and user-space KWin 6 `login` hold-and-fade scripted effect.
-- **Icons:** `SmileOS-Icons` monochrome white icon theme including consistent white directory/folder icons.
-- **App Styling:** GTK 3/4 themes (`Noto Sans, 10` for readability), Konsole `SmileOS` profile and prompt, and Firefox `userChrome.css` / `userContent.css` custom dark styling with Blood Moon New Tab artwork.
+- **KWin Window Decoration & Effects:** `SmileOS-V1` Aurorae theme (5 px sculpted pitch-black 3D frame, raised inset titlebar plate, framed app icon, double-beveled `[ _ ][ □ ]  [ × ]` controls) and user-space KWin 6 `login` hold-and-fade scripted effect.
+- **Icons:** `SmileOS-Icons` icon theme with gradient crimson folders, retro crimson `Desktop` mini-screen icon, and high-legibility `Home` / `Trash` icons.
+- **App Styling:** `SmileOS-Retro` Kvantum Qt6 theme (pitch-black 2 px double-bevels, sunken views, `#6E121B` selection, checkerboard scrollbars with boxed `▲`/`▼` buttons), matching GTK 3/4 themes, Konsole `SmileOS` profile with classic MenuBar and `smile_fetch.py` V1 telemetry banner, and Firefox `userChrome.css` / `userContent.css` dark styling with Blood Moon New Tab artwork.
 - **Typography & Wallpapers:** bundled **VCR OSD Mono** font (`VCR_OSD_MONO_1.001.ttf` with clean Cyrillic fallback) and bundled 4K/HD V1 wallpapers.
 
 ### Boot Splash & `MACHINE ACCESS` Login / Lock Screen
@@ -89,7 +89,7 @@ SmileOS transforms your laptop into a live diagnostic machine interface — trac
 
 - **OS & Desktop:** Fedora Linux with KDE Plasma 6 (Wayland) — developed and tested on Fedora 45 / Plasma 6.8.
 - **Runtime:** Python 3 (stdlib only), `systemd --user`, `kpackagetool6`.
-- **Recommended tools:** `kdialog` (for `V1 SHELL` masked `SUDO_ASKPASS` prompts), `konsole`, `tuned-ppd` or `power-profiles-daemon` (for `POWER PROFILE`), and Firefox (optional browser theme).
+- **Recommended tools:** `kvantum` (`sudo dnf install kvantum` — optional, for the full `SmileOS-Retro` 3D Qt widget theme; `install.sh` auto-detects `libkvantum.so` and falls back cleanly to `Breeze`), `kdialog` (for `V1 SHELL` masked `SUDO_ASKPASS` prompts), `konsole`, `tuned-ppd` or `power-profiles-daemon` (for `POWER PROFILE`), and Firefox (optional browser theme).
 
 ---
 
@@ -218,6 +218,7 @@ SmileOS/
 │   ├── smile_ctl.py          # CLI controller & IPC client
 │   ├── smile_term.py         # V1 SHELL command runner (detached GUI + sudo askpass)
 │   ├── smile_askpass.py      # Native kdialog masked SUDO_ASKPASS helper
+│   ├── smile_fetch.py        # Minimalist ULTRAKILL V1 terminal fetch banner
 │   └── smileos/              # Collectors, diagnostics, integrity, fuel rank, IPC, idle watcher
 ├── plasmoids/
 │   ├── org.smileos.topbar/       # Top bar + DAMAGE REPORT drawer
@@ -227,10 +228,11 @@ SmileOS/
 ├── themes/
 │   ├── color-scheme/         # SmileOS.colors
 │   ├── plasma-theme/         # SmileOS-Dark
+│   ├── kvantum/SmileOS-Retro/# Pitch-black 3D double-bevel Kvantum Qt6 theme
 │   ├── kwin-decoration/      # SmileOS-V1 (Aurorae)
 │   ├── kwin-effects/login/   # KWin 6 splash hold-and-fade scripted effect
 │   ├── look-and-feel/        # org.smileos.desktop (KSplash typewriter)
-│   ├── icons/SmileOS-Icons/  # Monochrome white icon & folder theme
+│   ├── icons/SmileOS-Icons/  # Gradient crimson folders & SmileOS icon theme
 │   ├── konsole/              # SmileOS Konsole profile, colorscheme, bashrc
 │   ├── gtk-3.0/ gtk-4.0/     # GTK dark styling
 │   └── firefox/              # userChrome.css, userContent.css, user.js, New Tab art

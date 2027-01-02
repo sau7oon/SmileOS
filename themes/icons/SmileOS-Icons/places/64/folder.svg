@@ -1,3 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <polygon points="4,10 26,10 31,17 60,17 60,54 4,54" fill="#FFFFFF"/>
+  <defs>
+    <linearGradient id="f64folderBody" x1="0" y1="18" x2="0" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF565E"/>
+      <stop offset="48%" stop-color="#DC1E2C"/>
+      <stop offset="100%" stop-color="#9E0B16"/>
+    </linearGradient>
+    <linearGradient id="f64folderTab" x1="0" y1="10" x2="0" y2="20" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B81826"/>
+      <stop offset="100%" stop-color="#7A0712"/>
+    </linearGradient>
+  </defs>
+  <polygon points="4.5,10.5 25.5,10.5 30.5,17.5 59.5,17.5 59.5,24 4.5,24" fill="url(#f64folderTab)" stroke="#2E0005" stroke-width="1.2" stroke-linejoin="miter"/>
+  <rect x="4.5" y="18.5" width="55" height="35" fill="url(#f64folderBody)" stroke="#2E0005" stroke-width="1.2"/>
+  <line x1="5.5" y1="19.6" x2="58.5" y2="19.6" stroke="#FF9298" stroke-width="1.2" stroke-opacity="0.72"/>
+  <line x1="5.5" y1="52.4" x2="58.5" y2="52.4" stroke="#5A030A" stroke-width="1.4" stroke-opacity="0.9"/>
+
 </svg>
